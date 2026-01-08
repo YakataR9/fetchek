@@ -1,0 +1,9 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.user-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+            width: 400px;
+}
